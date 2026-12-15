@@ -1,0 +1,380 @@
+/* Token reporting and task calendar use the same quiet surfaces as the app catalog. */
+.token-usage .usage-heading h2,
+.task-calendar-header h2 {
+  color: #2c3d53;
+  font-size: 24px;
+  font-weight: 600;
+}
+.usage-heading,
+.task-calendar-header,
+.automation-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.usage-heading {
+  margin-bottom: 20px;
+}
+.usage-heading p,
+.task-calendar-header p {
+  font-size: 13px;
+  margin-top: 3px;
+}
+.usage-actions,
+.task-calendar-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.usage-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  padding-block: 15px 19px;
+  margin: 0 0 24px;
+  border-block: 1px solid var(--hairline);
+}
+.usage-metrics dt,
+.usage-sources dt {
+  color: var(--muted);
+  font-size: 14px;
+}
+.usage-metrics dd {
+  margin: 4px 0 0;
+  color: #28394e;
+  font-size: clamp(21px, 2.4vw, 32px);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.token-usage h3 {
+  margin: 21px 0 12px;
+  font-size: 16px;
+  font-weight: 600;
+}
+.usage-trend {
+  position: relative;
+  padding-left: 43px;
+}
+.usage-plot {
+  display: grid;
+  grid-template-columns: repeat(30, minmax(0, 1fr));
+  gap: 3px;
+  height: 164px;
+  background: repeating-linear-gradient(
+    to top,
+    transparent 0 calc(50% - 1px),
+    #e9eef5 calc(50% - 1px) 50%
+  );
+}
+.usage-axis {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 164px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+.usage-column {
+  display: flex;
+  min-width: 0;
+  height: 100%;
+  align-items: flex-end;
+  border-radius: 3px 3px 0 0;
+}
+.usage-column[aria-pressed="true"] {
+  background: #e9f3ff;
+}
+.usage-stack {
+  display: flex;
+  flex-direction: column-reverse;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 3px 3px 0 0;
+}
+.usage-stack > span {
+  flex: none;
+}
+.usage-dates,
+.usage-legend,
+.usage-day-detail {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 13px;
+  color: #5d6d83;
+  font-size: 12px;
+  margin-top: 8px;
+}
+.usage-dates {
+  justify-content: space-between;
+  font-variant-numeric: tabular-nums;
+}
+.usage-legend > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  overflow-wrap: anywhere;
+}
+.usage-legend i {
+  width: 9px;
+  height: 9px;
+  border-radius: 3px;
+  flex: none;
+}
+.usage-day-detail {
+  margin-top: 11px;
+  border-top: 1px solid var(--hairline);
+  padding-top: 10px;
+  min-height: 29px;
+}
+.usage-day-detail strong {
+  color: #344863;
+}
+.usage-sources {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 8px 18px;
+  margin: 0;
+}
+.usage-sources > div {
+  display: flex;
+  justify-content: space-between;
+  padding-block: 8px;
+  border-bottom: 1px solid var(--hairline);
+  gap: 8px;
+}
+.usage-sources dd {
+  margin: 0;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+.usage-empty {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--muted);
+  padding-block: 10px;
+}
+.usage-model-table {
+  margin-top: 18px;
+  overflow: auto;
+}
+.usage-model-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.usage-model-table :is(th, td) {
+  text-align: left;
+  padding: 9px 8px;
+  border-bottom: 1px solid var(--hairline);
+}
+.usage-model-table th small {
+  display: block;
+  color: var(--muted);
+  font-weight: 400;
+}
+.usage-model-table td {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.automation-toolbar {
+  margin-bottom: 17px;
+}
+.automation-toolbar > .catalog-segments button {
+  font-size: 13px;
+  padding-inline: 12px;
+}
+.automation-filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  background: #f5f8fc;
+  border-radius: 10px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.automation-filter select {
+  padding: 3px 5px;
+  border: 0;
+  background: transparent;
+  color: #3b506b;
+}
+.task-calendar-header {
+  margin-bottom: 13px;
+}
+.task-calendar-controls {
+  padding: 3px;
+  background: #f6f8fc;
+  border: 1px solid #e7eef7;
+  border-radius: 12px;
+}
+.task-calendar-controls > .button {
+  min-height: 31px;
+  padding: 4px 10px;
+  background: transparent;
+  border: 0;
+}
+.task-calendar-week,
+.task-calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+.task-calendar-week > span {
+  color: #626f82;
+  text-align: center;
+  font-size: 13px;
+  padding: 9px 4px;
+  background: #f5f8fc;
+}
+.task-calendar-grid {
+  border-top: 1px solid #e8edf5;
+  border-left: 1px solid #e8edf5;
+}
+.task-calendar-day {
+  min-width: 0;
+  min-height: 112px;
+  padding: 5px;
+  border-bottom: 1px solid #e8edf5;
+  border-right: 1px solid #e8edf5;
+}
+.task-calendar-day[data-outside="true"] {
+  background: #fafbfc;
+}
+.task-calendar-day[data-outside="true"] > .task-calendar-date {
+  color: #909aa8;
+}
+.task-calendar-day[data-today="true"] {
+  background: #f8fbff;
+}
+.task-calendar-date {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  margin-bottom: 3px;
+  border-radius: 50%;
+  color: #465a75;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.task-calendar-date:hover {
+  background: #eaf3ff;
+}
+.task-calendar-date[aria-current="date"] {
+  color: #fff;
+  background: #1179de;
+}
+.task-calendar-event {
+  display: grid;
+  gap: 2px;
+  width: 100%;
+  min-width: 0;
+  padding: 4px 6px;
+  margin-bottom: 3px;
+  text-align: left;
+  border-left: 2px solid #9aabc0;
+  border-radius: 5px;
+  background: #f2f5f9;
+  color: #405670;
+}
+.task-calendar-event:hover {
+  filter: brightness(0.97);
+}
+.task-calendar-event[data-tone="planned"] {
+  border-color: #569bea;
+  background: #ebf4ff;
+  color: #24578d;
+}
+.task-calendar-event[data-tone="error"] {
+  border-color: #d9797b;
+  background: #fff1f1;
+  color: #963f42;
+}
+.task-calendar-event > strong {
+  font-size: 12px;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.task-calendar-event > span {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 10px;
+  line-height: 1.3;
+}
+.task-calendar-more {
+  padding-inline: 5px;
+  font-size: 11px;
+}
+.task-calendar-agenda {
+  display: grid;
+  gap: 6px;
+}
+.task-calendar-agenda .task-calendar-event {
+  padding: 9px 11px;
+}
+.task-calendar-agenda .task-calendar-event > strong {
+  font-size: 15px;
+}
+.task-calendar-agenda .task-calendar-event > span {
+  font-size: 12px;
+}
+.task-name {
+  text-align: left;
+  font-weight: inherit;
+}
+.task-name:hover {
+  color: var(--blue);
+}
+.automation-inspect-meta {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+}
+.automation-inspect-meta > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 14px;
+}
+.automation-inspect-meta dt {
+  color: var(--muted);
+  flex: none;
+}
+.automation-inspect-meta dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.automation-inspect-message {
+  white-space: pre-wrap;
+  margin: 13px 0;
+  color: #40536b;
+}
+.automation-inspect-runs .document-row {
+  padding-block: 9px;
+}
+.automation-detail-actions {
+  flex-wrap: wrap;
+}
+.automation-run-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-block: 9px;
+  color: var(--muted);
+  font-size: 13px;
+}

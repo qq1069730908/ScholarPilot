@@ -1,0 +1,35 @@
+Bundled provider icons: deepseek-color.svg, anthropic.svg, openai.svg, gemini-color.svg.
+Source: https://github.com/lobehub/lobe-icons/tree/79b551cf26aab9ea4ac701fb807160950a5b860f/packages/static-svg/icons
+Unmodified SVG assets. Brand marks belong to their respective owners.
+
+MIT License
+
+Copyright (c) 2023 LobeHub
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+Additional assets from the same pinned LobeHub source: azure-color.svg, bedrock-color.svg, nvidia-color.svg, ollama.svg, mistral-color.svg, qwen-color.svg, zhipu-color.svg, minimax-color.svg, volcengine-color.svg, siliconcloud-color.svg, modelscope-color.svg, moonshot.svg, xai.svg.
+
+Additional brand marks, unchanged and used to identify the corresponding services:
+OpenRouter: https://openrouter.ai/brand/logos/transparent/glyph/svg/glyph-grape.svg
+OpenCode: https://opencode.ai/favicon-96x96-v3.png
+Eden AI: https://cdn.prod.website-files.com/61e7d259b7746e2d1df0b68d/6a63231f550a424753eaf4b3_eden%20ai%20logo%20light.png
+OrcaRouter: https://www.orcarouter.ai/orca-icon-192.png
+Groq: https://groq.com/favicon.svg
+Kimi: https://github.com/MoonshotAI/Branding-Guide/blob/main/scenarios/04-k-only/k-only-light.svg
+Hugging Face: existing public/catalog-logos/hugging-face.svg; https://huggingface.co/brand

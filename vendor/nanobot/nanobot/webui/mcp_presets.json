@@ -1,0 +1,173 @@
+[
+  {
+    "name": "research-stats",
+    "display_name": "科研数据统计",
+    "category": "research",
+    "description": "在本机计算一组实验数值的均值、范围和样本标准差。",
+    "docs_url": "https://docs.python.org/3/library/statistics.html",
+    "transport": "stdio",
+    "install_supported": true,
+    "brand_domain": "python.org",
+    "brand_color": "#3776AB",
+    "server": {
+      "type": "stdio",
+      "command": "python",
+      "args": [
+        "-m",
+        "nanobot.apps.research_stats"
+      ]
+    }
+  },
+  {
+    "name": "xmind",
+    "display_name": "Xmind",
+    "category": "productivity",
+    "description": "整理研究假设、实验分支与方法之间的关系。",
+    "docs_url": "https://xmind.com/user-guide/xmind-mcp",
+    "transport": "streamableHttp",
+    "install_supported": true,
+    "brand_domain": "xmind.com",
+    "brand_color": "#F4B41A",
+    "server": {
+      "type": "streamableHttp",
+      "auth": "oauth",
+      "url": "https://app.xmind.com/api/mcp",
+      "tool_timeout": 60
+    },
+    "requires": "Xmind account",
+    "note": "Connects securely in your browser with Xmind OAuth."
+  },
+  {
+    "name": "consensus",
+    "display_name": "Consensus",
+    "category": "research",
+    "description": "检索同行评审论文，汇总与研究问题相关的文献。",
+    "docs_url": "https://docs.consensus.app/consensus-mcp",
+    "transport": "streamableHttp",
+    "install_supported": true,
+    "brand_domain": "consensus.app",
+    "brand_color": "#48A5A2",
+    "server": {
+      "type": "streamableHttp",
+      "auth": "oauth",
+      "url": "https://mcp.consensus.app/mcp",
+      "tool_timeout": 60
+    },
+    "requires": "Consensus account"
+  },
+  {
+    "name": "scite",
+    "display_name": "Scite",
+    "category": "research",
+    "description": "查找科学论文及引用上下文，区分支持和质疑原结论的引用。",
+    "docs_url": "https://scite.ai/mcp",
+    "transport": "streamableHttp",
+    "install_supported": true,
+    "brand_domain": "scite.ai",
+    "brand_color": "#DB6C20",
+    "server": {
+      "type": "streamableHttp",
+      "auth": "oauth",
+      "url": "https://api.scite.ai/mcp",
+      "tool_timeout": 60
+    },
+    "requires": "Scite account",
+    "note": "Requires a paid plan or an active trial."
+  },
+  {
+    "name": "readwise",
+    "display_name": "Readwise",
+    "category": "productivity",
+    "description": "检索已收藏的论文阅读材料和高亮摘录。",
+    "docs_url": "https://readwise.io/mcp",
+    "transport": "streamableHttp",
+    "install_supported": true,
+    "brand_domain": "readwise.io",
+    "brand_color": "#E6A44D",
+    "server": {
+      "type": "streamableHttp",
+      "auth": "oauth",
+      "url": "https://mcp2.readwise.io/mcp",
+      "tool_timeout": 60
+    },
+    "requires": "Readwise account"
+  },
+  {
+    "name": "deepnote",
+    "display_name": "Deepnote",
+    "category": "analytics",
+    "description": "在已授权的工作区中读取和运行实验笔记本。",
+    "docs_url": "https://deepnote.com/docs/deepnote-mcp",
+    "transport": "streamableHttp",
+    "install_supported": true,
+    "brand_domain": "deepnote.com",
+    "brand_color": "#5269C7",
+    "server": {
+      "type": "streamableHttp",
+      "url": "https://deepnote.com/mcp",
+      "tool_timeout": 60
+    },
+    "fields": [
+      {
+        "name": "deepnote_api_key",
+        "label": "Deepnote workspace API key",
+        "target": [
+          "header",
+          "Authorization"
+        ],
+        "env_var": "DEEPNOTE_API_KEY",
+        "placeholder": "Paste your token",
+        "value_prefix": "Bearer "
+      }
+    ],
+    "requires": "Deepnote workspace API key"
+  },
+  {
+    "name": "hugging-face",
+    "display_name": "Hugging Face",
+    "category": "research",
+    "description": "检索研究用模型、数据集和相关论文。",
+    "docs_url": "https://huggingface.co/docs/hub/agents-mcp",
+    "transport": "streamableHttp",
+    "install_supported": true,
+    "brand_domain": "huggingface.co",
+    "brand_color": "#5269C7",
+    "server": {
+      "type": "streamableHttp",
+      "url": "https://huggingface.co/mcp",
+      "tool_timeout": 60
+    },
+    "fields": [
+      {
+        "name": "hugging_face_token",
+        "label": "Hugging Face token (optional)",
+        "target": [
+          "header",
+          "Authorization"
+        ],
+        "required": false,
+        "env_var": "HF_TOKEN",
+        "placeholder": "hf_...",
+        "value_prefix": "Bearer "
+      }
+    ],
+    "requires": "Network access; token optional"
+  },
+  {
+    "name": "wolfram",
+    "display_name": "Wolfram",
+    "category": "research",
+    "description": "执行数学计算和符号推导。",
+    "docs_url": "https://support.wolfram.com/75237",
+    "transport": "streamableHttp",
+    "install_supported": true,
+    "brand_domain": "wolfram.com",
+    "brand_color": "#5269C7",
+    "server": {
+      "type": "streamableHttp",
+      "url": "https://agenttools.wolfram.com/mcp",
+      "tool_timeout": 60
+    },
+    "requires": "Network access"
+  }
+]

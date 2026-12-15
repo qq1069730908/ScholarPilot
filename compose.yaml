@@ -1,0 +1,24 @@
+name: scholarpilot
+
+services:
+  scholarpilot:
+    image: scholarpilot:local
+    build: .
+    init: true
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${SCHOLARPILOT_PORT:-8780}:8765"
+    environment:
+      XDG_DATA_HOME: /home/scholarpilot/.nanobot/xdg-data
+    volumes:
+      - scholarpilot-data:/home/scholarpilot/.nanobot
+    shm_size: 256mb
+    healthcheck:
+      test: ["CMD", "python", "/opt/scholarpilot/scholarpilot.py", "health"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 15s
+
+volumes:
+  scholarpilot-data:

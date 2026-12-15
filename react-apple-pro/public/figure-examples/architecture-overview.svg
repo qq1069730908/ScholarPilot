@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864 486" role="img" aria-labelledby="title">
+  <title id="title">模型架构示例 · 多模态检索增强框架</title>
+  <defs>
+    <marker id="arr-b" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M1 1.2 6.2 4 1 6.8" fill="none" stroke="#4f7cc4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-t" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M1 1.2 6.2 4 1 6.8" fill="none" stroke="#2c8f82" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <linearGradient id="hero-blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2f7ff"/>
+      <stop offset="100%" stop-color="#e5f0ff"/>
+    </linearGradient>
+    <linearGradient id="hero-teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eefaf8"/>
+      <stop offset="100%" stop-color="#def4f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="864" height="486" fill="#ffffff"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" fill="#18273f">
+    <text x="48" y="54" font-size="13" font-weight="600" fill="#0071e3" letter-spacing="1.2">ARCHITECTURE OVERVIEW</text>
+    <text x="48" y="84" font-size="26" font-weight="700" letter-spacing="-0.4">多模态检索增强推理架构</text>
+    <text x="816" y="82" text-anchor="end" font-size="13" fill="#6b7a90">Fig. 1 · End-to-End Pipeline</text>
+    <line x1="48" y1="102" x2="816" y2="102" stroke="#e6eef8" stroke-width="1.2"/>
+
+    <!-- Stage 1: Inputs -->
+    <rect x="48" y="128" width="170" height="296" rx="16" fill="#f9fbfe" stroke="#dbe7f5" stroke-width="1.2"/>
+    <text x="68" y="158" font-size="14" font-weight="700" fill="#274775">01 输入表征</text>
+
+    <rect x="66" y="178" width="134" height="62" rx="11" fill="#ffffff" stroke="#c8dcf5"/>
+    <rect x="78" y="191" width="26" height="26" rx="7" fill="#e8f2ff"/>
+    <path d="M85 200h12M85 205h10M85 210h8" stroke="#0071e3" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="112" y="205" font-size="13" font-weight="600">论文正文</text>
+    <text x="112" y="224" font-size="11" fill="#687a92">切片与锚点</text>
+
+    <rect x="66" y="256" width="134" height="62" rx="11" fill="#ffffff" stroke="#c8dcf5"/>
+    <rect x="78" y="269" width="26" height="26" rx="7" fill="#eef1ff"/>
+    <rect x="84" y="275" width="14" height="14" rx="2.5" fill="none" stroke="#5368c9" stroke-width="1.6"/>
+    <circle cx="88.5" cy="279.5" r="1.5" fill="#5368c9"/>
+    <path d="M85 287l4-4 3 2.5 3-3.5" fill="none" stroke="#5368c9" stroke-width="1.4"/>
+    <text x="112" y="283" font-size="13" font-weight="600">图表语义</text>
+    <text x="112" y="302" font-size="11" fill="#687a92">视觉版面编码</text>
+
+    <rect x="66" y="334" width="134" height="62" rx="11" fill="#ffffff" stroke="#c8dcf5"/>
+    <rect x="78" y="347" width="26" height="26" rx="7" fill="#e7f7f4"/>
+    <circle cx="91" cy="360" r="6" fill="none" stroke="#188677" stroke-width="1.6"/>
+    <path d="M91 356v4l2.8 1.8" stroke="#188677" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="112" y="361" font-size="13" font-weight="600">研究问题</text>
+    <text x="112" y="380" font-size="11" fill="#687a92">意图与约束</text>
+
+    <!-- Arrows 1 -> 2 -->
+    <g stroke="#4f7cc4" stroke-width="1.6" fill="none" marker-end="url(#arr-b)">
+      <path d="M204 209h50"/>
+      <path d="M204 287h50"/>
+      <path d="M204 365h50"/>
+    </g>
+
+    <!-- Stage 2: Fusion & Retrieval Core -->
+    <rect x="262" y="128" width="320" height="296" rx="16" fill="url(#hero-blue)" stroke="#bfd8f7" stroke-width="1.3"/>
+    <text x="284" y="158" font-size="14" font-weight="700" fill="#0d5bb5">02 跨模态对齐与证据检索核心</text>
+
+    <rect x="284" y="178" width="276" height="68" rx="12" fill="#ffffff" stroke="#c5dbf6"/>
+    <text x="422" y="203" text-anchor="middle" font-size="13.5" font-weight="700">双路语义编码器 · Dual-Tower</text>
+    <rect x="302" y="214" width="112" height="22" rx="6" fill="#edf4ff"/>
+    <text x="358" y="229" text-anchor="middle" font-size="11.5" fill="#185fb7">稠密向量索引</text>
+    <rect x="424" y="214" width="118" height="22" rx="6" fill="#f1effe"/>
+    <text x="483" y="229" text-anchor="middle" font-size="11.5" fill="#5246b5">结构化引文图谱</text>
+
+    <path d="M422 246v22" stroke="#4f7cc4" stroke-width="1.6" marker-end="url(#arr-b)"/>
+
+    <rect x="284" y="274" width="276" height="62" rx="12" fill="#0071e3"/>
+    <text x="422" y="301" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">Cross-Attention 证据重排</text>
+    <text x="422" y="322" text-anchor="middle" font-size="12" fill="#d7eaff">置信度门控 · 冲突检测 · 页码级溯源</text>
+
+    <path d="M422 336v20" stroke="#4f7cc4" stroke-width="1.6" marker-end="url(#arr-b)"/>
+
+    <rect x="284" y="362" width="276" height="44" rx="11" fill="#ffffff" stroke="#bfd8f7"/>
+    <text x="422" y="389" text-anchor="middle" font-size="13" font-weight="600" fill="#234877">Top-K 可验证证据包 (Grounded Context)</text>
+
+    <!-- Arrow 2 -> 3 -->
+    <path d="M582 288h48" stroke="#2c8f82" stroke-width="1.8" fill="none" marker-end="url(#arr-t)"/>
+
+    <!-- Stage 3: Synthesis Outputs -->
+    <rect x="638" y="128" width="178" height="296" rx="16" fill="url(#hero-teal)" stroke="#bde3dc" stroke-width="1.2"/>
+    <text x="658" y="158" font-size="14" font-weight="700" fill="#126e62">03 结构化输出</text>
+
+    <rect x="656" y="182" width="142" height="68" rx="12" fill="#ffffff" stroke="#c3e5df"/>
+    <text x="672" y="208" font-size="14" font-weight="700" fill="#154742">研究结论</text>
+    <text x="672" y="229" font-size="11.5" fill="#527773">带内联引文标注</text>
+    <rect x="752" y="194" width="34" height="18" rx="5" fill="#e5f7f3"/>
+    <text x="769" y="207" text-anchor="middle" font-size="10.5" font-weight="600" fill="#127a6c">[1,3]</text>
+
+    <rect x="656" y="266" width="142" height="68" rx="12" fill="#ffffff" stroke="#c3e5df"/>
+    <text x="672" y="292" font-size="14" font-weight="700" fill="#154742">科研 Wiki 词条</text>
+    <text x="672" y="313" font-size="11.5" fill="#527773">自动写入关系网络</text>
+
+    <rect x="656" y="350" width="142" height="54" rx="12" fill="#147a6d"/>
+    <text x="727" y="382" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">可编辑矢量图稿</text>
+
+    <text x="432" y="458" text-anchor="middle" font-size="12" fill="#7c8ea6">示例图 · 模型架构模板（支持自动提取论文模块与拖拽排版）</text>
+  </g>
+</svg>

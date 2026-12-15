@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864 486" role="img" aria-labelledby="title">
+  <title id="title">实验结果示例 · 多基准精度与延迟对比</title>
+  <defs>
+    <linearGradient id="bar-primary" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1985ff"/>
+      <stop offset="100%" stop-color="#0066d6"/>
+    </linearGradient>
+    <linearGradient id="area-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0071e3" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0071e3" stop-opacity="0.01"/>
+    </linearGradient>
+  </defs>
+  <rect width="864" height="486" fill="#ffffff"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" fill="#18273f">
+    <text x="48" y="54" font-size="13" font-weight="600" fill="#0071e3" letter-spacing="1.2">BENCHMARK &amp; ABLATION</text>
+    <text x="48" y="84" font-size="26" font-weight="700" letter-spacing="-0.4">基准性能与消融实验对比</text>
+    <line x1="48" y1="102" x2="816" y2="102" stroke="#e6eef8" stroke-width="1.2"/>
+
+    <!-- Panel A: Grouped Bar Chart -->
+    <rect x="48" y="124" width="372" height="302" rx="16" fill="#fafcff" stroke="#dde8f6" stroke-width="1.2"/>
+    <text x="70" y="152" font-size="14.5" font-weight="700">(a) 跨数据集准确率对比 (%)</text>
+
+    <!-- Legend (own crisp row below title) -->
+    <rect x="70" y="165" width="10" height="10" rx="2.5" fill="#bfd3ec"/>
+    <text x="85" y="174" font-size="11.5" fill="#5c6e85">Baseline</text>
+    <rect x="148" y="165" width="10" height="10" rx="2.5" fill="#6fa6eb"/>
+    <text x="163" y="174" font-size="11.5" fill="#5c6e85">RAG-v2</text>
+    <rect x="220" y="165" width="10" height="10" rx="2.5" fill="#0071e3"/>
+    <text x="235" y="174" font-size="11.5" font-weight="600" fill="#0071e3">Ours (ScholarPilot)</text>
+
+    <!-- Grid lines -->
+    <g stroke="#e6eef8" stroke-width="1">
+      <line x1="94" y1="196" x2="394" y2="196"/>
+      <line x1="94" y1="242" x2="394" y2="242"/>
+      <line x1="94" y1="288" x2="394" y2="288"/>
+      <line x1="94" y1="334" x2="394" y2="334"/>
+    </g>
+    <line x1="94" y1="380" x2="394" y2="380" stroke="#9db2cb" stroke-width="1.2"/>
+    <g font-size="11" fill="#6c7e96" text-anchor="end">
+      <text x="86" y="200">95</text>
+      <text x="86" y="246">85</text>
+      <text x="86" y="292">75</text>
+      <text x="86" y="338">65</text>
+      <text x="86" y="384">55</text>
+    </g>
+
+    <!-- Group 1 -->
+    <rect x="114" y="294" width="18" height="86" rx="4" fill="#bfd3ec"/>
+    <rect x="136" y="266" width="18" height="114" rx="4" fill="#6fa6eb"/>
+    <rect x="158" y="218" width="18" height="162" rx="4" fill="url(#bar-primary)"/>
+    <text x="167" y="211" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0071e3">90.2</text>
+    <text x="145" y="401" text-anchor="middle" font-size="12" fill="#465a73">SciQA</text>
+
+    <!-- Group 2 -->
+    <rect x="214" y="310" width="18" height="70" rx="4" fill="#bfd3ec"/>
+    <rect x="236" y="274" width="18" height="106" rx="4" fill="#6fa6eb"/>
+    <rect x="258" y="226" width="18" height="154" rx="4" fill="url(#bar-primary)"/>
+    <text x="267" y="219" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0071e3">88.4</text>
+    <text x="245" y="401" text-anchor="middle" font-size="12" fill="#465a73">PaperBench</text>
+
+    <!-- Group 3 -->
+    <rect x="314" y="282" width="18" height="98" rx="4" fill="#bfd3ec"/>
+    <rect x="336" y="252" width="18" height="128" rx="4" fill="#6fa6eb"/>
+    <rect x="358" y="204" width="18" height="176" rx="4" fill="url(#bar-primary)"/>
+    <text x="367" y="197" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0071e3">93.1</text>
+    <text x="345" y="401" text-anchor="middle" font-size="12" fill="#465a73">CiteEval</text>
+
+    <!-- Panel B: Scaling Curve -->
+    <rect x="444" y="124" width="372" height="302" rx="16" fill="#fafcff" stroke="#dde8f6" stroke-width="1.2"/>
+    <text x="466" y="156" font-size="15" font-weight="700">(b) 检索预算与事实一致性曲线</text>
+
+    <g stroke="#e6eef8" stroke-width="1">
+      <line x1="490" y1="196" x2="790" y2="196"/>
+      <line x1="490" y1="242" x2="790" y2="242"/>
+      <line x1="490" y1="288" x2="790" y2="288"/>
+      <line x1="490" y1="334" x2="790" y2="334"/>
+    </g>
+    <line x1="490" y1="380" x2="790" y2="380" stroke="#9db2cb" stroke-width="1.2"/>
+    <g font-size="11" fill="#6c7e96" text-anchor="end">
+      <text x="482" y="200">1.0</text>
+      <text x="482" y="246">0.9</text>
+      <text x="482" y="292">0.8</text>
+      <text x="482" y="338">0.7</text>
+      <text x="482" y="384">0.6</text>
+    </g>
+    <g font-size="11.5" fill="#465a73" text-anchor="middle">
+      <text x="515" y="401">k=2</text>
+      <text x="580" y="401">k=4</text>
+      <text x="645" y="401">k=8</text>
+      <text x="710" y="401">k=16</text>
+      <text x="775" y="401">k=32</text>
+    </g>
+
+    <!-- Area + Curve Ours -->
+    <path d="M515 322 L580 264 L645 224 L710 208 L775 202 L775 380 L515 380 Z" fill="url(#area-fill)"/>
+    <path d="M515 322 L580 264 L645 224 L710 208 L775 202" fill="none" stroke="#0071e3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Curve Baseline -->
+    <path d="M515 352 L580 318 L645 294 L710 286 L775 290" fill="none" stroke="#8fa6c2" stroke-width="2" stroke-dasharray="5 4" stroke-linecap="round"/>
+
+    <g fill="#ffffff" stroke="#0071e3" stroke-width="2.4">
+      <circle cx="515" cy="322" r="4.5"/>
+      <circle cx="580" cy="264" r="4.5"/>
+      <circle cx="645" cy="224" r="4.5"/>
+      <circle cx="710" cy="208" r="4.5"/>
+      <circle cx="775" cy="202" r="4.5"/>
+    </g>
+
+    <!-- Callout pill -->
+    <rect x="612" y="246" width="136" height="32" rx="9" fill="#ffffff" stroke="#c3dbf7"/>
+    <text x="680" y="266" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0071e3">最优甜点 · +14.8%</text>
+
+    <text x="432" y="458" text-anchor="middle" font-size="12" fill="#7c8ea6">示例图 · 实验数据对比模板（支持高精度 SVG 与出版级位图导出）</text>
+  </g>
+</svg>

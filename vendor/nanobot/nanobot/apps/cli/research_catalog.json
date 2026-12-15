@@ -1,0 +1,123 @@
+[
+  {
+    "name": "drawio",
+    "display_name": "Draw.io",
+    "entry_point": "drawio",
+    "category": "diagrams",
+    "description": "绘制可编辑的实验流程图和方法图，导出 PNG、SVG 或 PDF。",
+    "package_manager": "bundled",
+    "_source": "research"
+  },
+  {
+    "name": "pdfium",
+    "display_name": "PDFium",
+    "entry_point": "pypdfium2",
+    "category": "research",
+    "description": "查看论文 PDF 页数、提取原文和图片，或将指定页面渲染为图片。",
+    "package_manager": "bundled",
+    "_source": "research"
+  },
+  {
+    "name": "csvkit",
+    "display_name": "csvkit",
+    "entry_point": "csvstat",
+    "category": "data",
+    "description": "检查实验 CSV 的样本数、缺失值和各列的描述统计。",
+    "package_manager": "bundled",
+    "_source": "research"
+  },
+  {
+    "name": "zotero",
+    "display_name": "Zotero",
+    "version": "0.4.1",
+    "description": "管理研究文献与引文。",
+    "requires": "Zotero 7/8 desktop app (running), Python 3.10+",
+    "homepage": "https://www.zotero.org",
+    "source_url": "https://github.com/PiaoyangGuohai1/cli-anything-zotero",
+    "install_cmd": "pip install cli-anything-zotero",
+    "entry_point": "cli-anything-zotero",
+    "skill_md": "https://github.com/PiaoyangGuohai1/cli-anything-zotero/blob/main/cli_anything/zotero/skills/SKILL.md",
+    "category": "office",
+    "contributors": [
+      {
+        "name": "zhiwuyazhe_fjr",
+        "url": "https://github.com/zhiwuyazhe-fjr"
+      },
+      {
+        "name": "PiaoyangGuohai1",
+        "url": "https://github.com/PiaoyangGuohai1"
+      }
+    ]
+  },
+  {
+    "name": "inkscape",
+    "display_name": "Inkscape",
+    "version": "1.0.1",
+    "description": "编辑论文中的矢量图和图版。",
+    "requires": "inkscape (apt install inkscape)",
+    "homepage": "https://inkscape.org",
+    "source_url": null,
+    "install_cmd": "pip install git+https://github.com/HKUDS/CLI-Anything.git#subdirectory=inkscape/agent-harness",
+    "entry_point": "cli-anything-inkscape",
+    "skill_md": "skills/cli-anything-inkscape/SKILL.md",
+    "category": "image",
+    "contributors": [
+      {
+        "name": "CLI-Anything-Team",
+        "url": "https://github.com/HKUDS/CLI-Anything"
+      }
+    ]
+  },
+  {
+    "name": "openrefine",
+    "display_name": "OpenRefine",
+    "version": "1.0.1",
+    "description": "清洗、去重和核对研究数据。",
+    "requires": "OpenRefine 3.10.x or newer running as a local web server",
+    "homepage": "https://openrefine.org/",
+    "source_url": null,
+    "install_cmd": "pip install git+https://github.com/HKUDS/CLI-Anything.git#subdirectory=openrefine/agent-harness",
+    "entry_point": "cli-anything-openrefine",
+    "skill_md": "skills/cli-anything-openrefine/SKILL.md",
+    "category": "database",
+    "contributors": [
+      {
+        "name": "CLI-Anything-Team",
+        "url": "https://github.com/HKUDS/CLI-Anything"
+      }
+    ]
+  },
+  {
+    "name": "qgis",
+    "display_name": "QGIS",
+    "version": "1.0.0",
+    "description": "分析地理空间数据和绘制研究地图。",
+    "requires": "QGIS with qgis_process on PATH, PyQGIS importable",
+    "homepage": "https://qgis.org",
+    "install_cmd": "pip install git+https://github.com/HKUDS/CLI-Anything.git#subdirectory=QGIS/agent-harness",
+    "entry_point": "cli-anything-qgis",
+    "skill_md": "QGIS/agent-harness/cli_anything/qgis/skills/SKILL.md",
+    "category": "scientific",
+    "contributor": "scially",
+    "contributor_url": "https://github.com/scially"
+  },
+  {
+    "name": "unimol_tools",
+    "display_name": "Uni-Mol Tools",
+    "version": "1.0.0",
+    "description": "用 Uni-Mol 表征分子，用于分子性质预测实验。",
+    "requires": "PyTorch 1.12+, Uni-Mol Tools backend",
+    "homepage": "https://github.com/dptech-corp/Uni-Mol/tree/main/unimol_tools",
+    "source_url": null,
+    "install_cmd": "pip install git+https://github.com/HKUDS/CLI-Anything.git#subdirectory=unimol_tools/agent-harness",
+    "entry_point": "cli-anything-unimol-tools",
+    "skill_md": "skills/cli-anything-unimol-tools/SKILL.md",
+    "category": "science",
+    "contributors": [
+      {
+        "name": "545487677",
+        "url": "https://github.com/545487677"
+      }
+    ]
+  }
+]
